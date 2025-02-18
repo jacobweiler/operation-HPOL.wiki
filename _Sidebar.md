@@ -12,7 +12,7 @@
 ## Results
 
 ## Antenna Construction
-* [Variables of Evolved Antenna](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Variables-of-Evolved-Antenna)
+* [Variables of Evolved Antenna](https://github.com/jacobweiler/operation-HPOL/wiki/Variables-of-Evolved-Antenna-(VPOL---HPOL))
 
 ## Future Ideas / Plans
 
