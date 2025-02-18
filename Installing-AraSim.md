@@ -8,7 +8,7 @@ Quick Links:
 
 Step 1: 
 We need to add in the dependancies. AraSim needs multiple different packages to be able to run correctly. The easiest way on OSC to get these without a headache is to add the following to you .bashrc for your user.
-
+```
 cvmfs () {
     module load gnu/4.8.5
     export CC=`which gcc`
@@ -28,7 +28,7 @@ cvmfs () {
     #export JUPYTER_PATH=$HOME/.local/share/jupyter
     #export PYTHONPATH=/users/PAS0654/alansalgo1/.local/bin:/users/PAS0654/alansalgo1/.local/bin/pyrex:$PYTHONPATH
 }
-
+```
 
 If you want to view my bashrc
 - /users/PAS1977/jacobweiler/.bashrc
