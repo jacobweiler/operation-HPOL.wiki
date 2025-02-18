@@ -1,6 +1,6 @@
 # **GENETIS Ara Wiki**
 
-* [Home]()
+* [Home](https://github.com/jacobweiler/operation-HPOL/wiki)
 * [How to Run the Loop](https://github.com/jacobweiler/operation-HPOL/blob/master/README.md)
 
 ## Installing Software
