@@ -13,7 +13,7 @@
 
 ## Antenna Construction
 * [Variables of Evolved Antenna](https://github.com/jacobweiler/operation-HPOL/wiki/Variables-of-Evolved-Antenna-(VPOL---HPOL))
-
+* [What do loop part do?](https://github.com/jacobweiler/operation-HPOL/wiki/What-do-loop-part-do%3F)
 ## Future Ideas / Plans
 
 ## Optimization
