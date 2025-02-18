@@ -4,7 +4,7 @@
 * [How to Run the Loop](https://github.com/jacobweiler/operation-HPOL/blob/master/README.md)
 
 ## Installing Software
-* [Installing AraSim]()
+* [Installing AraSim](https://github.com/jacobweiler/operation-HPOL/wiki/Installing-AraSim)
 
 ## Runs
 
