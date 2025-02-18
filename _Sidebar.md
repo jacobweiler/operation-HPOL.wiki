@@ -5,7 +5,7 @@
 
 ## Installing Software
 * [Installing AraSim](https://github.com/jacobweiler/operation-HPOL/wiki/Installing-AraSim)
-
+* [Installing Ara Loop](https://github.com/jacobweiler/operation-HPOL/blob/master/README.md)
 ## Runs
 
 
